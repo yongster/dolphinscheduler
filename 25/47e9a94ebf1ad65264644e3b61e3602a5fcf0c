@@ -1,0 +1,19 @@
+deploy/kubernetes/dolphinscheduler/Chart.yaml
+  s_627c0db49f98b3::t_50b41d8fe22c09 54-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.11",
+  "base_commit_sha": "2547e9a94ebf1ad65264644e3b61e3602a5fcf0c",
+  "prompts": {},
+  "sessions": {
+    "s_627c0db49f98b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e4a68-3f3c-7b90-921a-b8c000dde911",
+        "model": "gpt-5.5"
+      },
+      "human_author": "yang3.xie <yang3.xie@ly.com>"
+    }
+  }
+}
