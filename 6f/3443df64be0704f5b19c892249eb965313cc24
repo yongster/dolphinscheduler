@@ -1,0 +1,19 @@
+dolphinscheduler-ui/src/views/projects/workflow/components/dag/index.tsx
+  s_d53c431663cb87::t_b8bae61253af01 130,152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "6f3443df64be0704f5b19c892249eb965313cc24",
+  "prompts": {},
+  "sessions": {
+    "s_d53c431663cb87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fe733-692d-7a23-a6f8-777ff10fd8da",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "yang3.xie <yang3.xie@ly.com>"
+    }
+  }
+}
