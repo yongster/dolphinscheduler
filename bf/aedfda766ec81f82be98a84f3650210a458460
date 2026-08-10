@@ -1,0 +1,21 @@
+dolphinscheduler-ui/src/views/projects/workflow/instance/detail/index.tsx
+  s_d53c431663cb87::t_4018f56175b898 56,59-62,64-69,77-80,127-136
+dolphinscheduler-ui/src/views/projects/workflow/definition/detail/index.tsx
+  s_d53c431663cb87::t_4018f56175b898 61,63-70,80-82,132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "bfaedfda766ec81f82be98a84f3650210a458460",
+  "prompts": {},
+  "sessions": {
+    "s_d53c431663cb87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fe733-692d-7a23-a6f8-777ff10fd8da",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "yang3.xie <yang3.xie@ly.com>"
+    }
+  }
+}
